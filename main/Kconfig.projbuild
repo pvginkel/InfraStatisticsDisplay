@@ -18,7 +18,7 @@ menu "Device Configuration"
 
     config INFRA_STATISTICS_ENDPOINT_RECV_TIMEOUT
         int "Infra statistics endpoint receive timeout in ms"
-        default 30000
+        default 120000
 
     config INFRA_STATISTICS_UPDATE_INTERVAL
         int "Update interval of the statistics in seconds"
