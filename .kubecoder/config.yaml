@@ -12,7 +12,6 @@ repos:
   # cloning esp-libs next to the workspace. Read-only here — nothing in this
   # environment writes to it.
   - url: https://github.com/pvginkel/esp-libs
-    shared: true
   # The homelab container images: infra-statistics (the backend this display
   # reads) and the esp-idf toolchain image this environment builds with.
   - url: https://github.com/pvginkel/DockerImages
@@ -41,8 +40,8 @@ preamble:
     test suite. Flashing and deployment are CI's and a hand step — they are not
     reachable from this environment.
 
-    /work/esp-libs is a shared, read-only checkout of the ESP component library
-    the build reads. Never write to it.
+    /work/esp-libs is a plain checkout of the ESP component library the
+    build reads, cloned beside this repo. Never write to it.
 
     Two things that will otherwise look like faults:
 

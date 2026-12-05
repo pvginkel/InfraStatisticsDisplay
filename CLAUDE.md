@@ -17,7 +17,7 @@ sides.
 
 The build needs the shared component library checked out **beside** this repo as `../esp-libs`
 (`main/idf_component.yml` uses `../../esp-libs/<component>` path dependencies and the top-level `CMakeLists.txt`
-pulls in their `sdkconfig.defaults`). CI clones it there; the KubeCoder environment mounts it read-only at
+pulls in their `sdkconfig.defaults`). CI clones it there; the KubeCoder environment clones it beside this repo at
 `/work/esp-libs`. Never edit it from here.
 
 ```sh
