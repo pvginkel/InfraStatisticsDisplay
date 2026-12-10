@@ -18,6 +18,9 @@
     {
       "path": "../DockerImages",
     },
+    {
+      "path": "../HomelabAppsDeploy",
+    },
   ],
   "settings": {
     "files.associations": {

@@ -15,6 +15,12 @@ repos:
   # The homelab container images: infra-statistics (the backend this display
   # reads) and the esp-idf toolchain image this environment builds with.
   - url: https://github.com/pvginkel/DockerImages
+  # The app deploy monorepo DockerImages' infra-statistics image is pinned into
+  # (its infra-statistics directory), which Argo CD syncs to prd. This repo's own
+  # pushes deploy over the air through IoTSupport, with no deploy repo; a push to
+  # DockerImages' infra-statistics rolls through here. Declared so that
+  # track_build.py finds its clone and follows that roll (ANS-440).
+  - url: https://github.com/pvginkel/HomelabAppsDeploy
 
 capabilities:
   github: rw
